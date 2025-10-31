@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bus Scheduler | Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🚌 Bus Scheduler</h1>
+    <div class="top-actions">
+      <span id="user-greet"></span>
+      <button id="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="panel bus-panel">
+      <h2>🚍 Manage Buses</h2>
+      <form id="bus-form" class="inline-form">
+        <input id="bus-number" placeholder="Bus No." required />
+        <input id="bus-capacity" type="number" placeholder="Capacity" required />
+        <button type="submit">Add / Update</button>
+      </form>
+      <table id="buses-table" class="data-table"></table>
+    </section>
+
+    <section class="panel route-panel">
+      <h2>🗺 Manage Routes</h2>
+      <form id="route-form" class="inline-form">
+        <input id="route-name" placeholder="Route name (e.g. City A → City B)" required />
+        <input id="route-stops" placeholder="Stops (comma separated)" required />
+        <button type="submit">Add / Update</button>
+      </form>
+      <table id="routes-table" class="data-table"></table>
+    </section>
+
+    <section class="panel schedule-panel">
+      <h2>🕒 Manage Schedules</h2>
+      <form id="sched-form" class="inline-form">
+        <select id="sched-bus"></select>
+        <select id="sched-route"></select>
+        <input id="sched-time" type="time" required />
+        <button type="submit">Add Schedule</button>
+      </form>
+      <table id="schedules-table" class="data-table"></table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Bus Scheduler | Developed by Aditya Kumar Patel</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
